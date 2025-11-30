@@ -1,0 +1,97 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.navbar{
+    background-color:white;
+    display:flex;
+    justify-content:flex-end;
+    padding:20px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+.navbar ul{
+    display:flex;
+    gap:30px;
+    list-style:none;
+    margin:0;
+    padding:0;
+}
+.navbar ul li{
+    cursor:pointer;
+    font-size:20px;
+}
+.navbar ul li:hover{
+    background-color:white;
+    text-transform: zoom-out ease 0.3s;
+    font-size:25px;
+}
+.navbar ul li3{
+    font-weight:bold;
+    background-color:white;
+    color:black;
+    font-size:20px;
+    cursor:pointer;
+}
+.navbar ul li3:hover{
+    color:blue;
+    text-transform:zoom-out ease 0.3s;
+    font-size:25px;
+}
+.main{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:60px;
+}
+.text{
+    width:50%;
+}
+.text h1{
+    font-size:40px;
+    margin-bottom:15px;
+}
+.text p{
+    font-size:20px;
+    line-height:1.6;
+}
+.text ul{
+    margin-top:20px;
+    list-style-type:square;
+    
+}
+.text ul li{
+    padding:5px;
+    font-size:20px;
+}
+.text a{
+    display:inline-block;
+    margin-top:20px;
+    color:#0066cc;
+    text-decoration:none;
+    font-size:25px;
+    background-color: aliceblue;
+   transition:transform 0.3s ease;
+}
+.profile img{
+    width:380px;
+    height:auto;
+    border-radius:10px;
+    
+}
+.text a:hover{
+    background-color:rgb(103, 175, 237);
+    color:rgb(0, 12, 231);
+    transform:translateY(-5px);
+    
+}
+@keyframes ahover{
+    from{
+        margin:square;
+        background-color:aliceblue;
+    }
+    to{
+        margin:circle;
+        background-color:rgb(103, 175, 237);
+    }
+}
